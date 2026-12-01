@@ -10,7 +10,7 @@
 (define from
   (letrec
     ((f (lambda (n)
-          (cons n (lambda () (from (+ n 1)))))))
+          (cons n (lambda () (f (+ n 1)))))))
     f))
 
 ; (range b e s): sequence b, b+s, b+2s, ... stopping before the first value past e,
